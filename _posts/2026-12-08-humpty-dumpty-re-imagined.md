@@ -36,4 +36,6 @@ Now only to be embraced without a fall
 
 
 
-Winter didn't just shorten the day..but my sanity too 😢 haiyyyaa. While I definitely wouldn't sing this version to my kid but the adult me couldn't help but re-imagine this classic rhyme
+Winter didn't just shorten the day..but my sanity too 😢 haiyyyaa. While I definitely wouldn't sing this version to my kid but the adult me couldn't help but re-imagine this classic rhyme. Anyway, there would be a day when you are going to meet someone , one who will make you unlearn a lot of things.   
+
+Things, which you were falsely made to believe were you. And the wall, the one which you built up high...well it is definitely going to let the light slip through the cracks. And needless to say , you know what happens when the light refracts right ? :rainbow: 
