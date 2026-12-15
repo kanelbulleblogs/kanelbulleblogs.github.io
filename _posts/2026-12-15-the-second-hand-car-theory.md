@@ -40,9 +40,9 @@ Btw, do you remember those slam books we paraded around more than our report car
 I begged my dad for one and he eventually did get me from the Satyam gallery but then Pappa being Pappa … he got me one of his sales manifestos — that god forsaken slam was as formal as the grammar rules from Wren and Martin .  
 
 The slam books back then were the millennial skibidi rizz - the more quirky and colourful they were, the more you looked cool . Naturally, the questionnaire in the book meant for the other kids to answer had to be witty -  giving as much insights on the person filling in your slam.
-Their likes- dislikes , their unforgettable memory, their taste in music , their crushes , the things they liked about you .. so yeah it was the old way of knowing people your age long before Tinder (*minus the chill ofc*) .  
+Their likes- dislikes , their unforgettable memory, their taste in music , their crushes , the things they liked about you .. so yeah it was the old way of knowing people your age long before Tinder ( ***minus the chill ofc*** ) .  
   
-Soooo I had the most ill fated one - which looked more like an immigration form at the counter (***it even had a square on the side to post a passport size photo- who in their right mind would do something like that ?!***). I had only about four or five people filling in the slam for me - out of which two were from my sister under different names and one from my grandma, so yeah you might gauge the level of loner I was.
+Soooo I had the most ill fated one - which looked more like an immigration form at the counter ( ***it even had a square on the side to post a passport size photo- who in their right mind would do something like that ?!*** ). I had only about four or five people filling in the slam for me - out of which two were from my sister under different names and one from my grandma, so yeah you might gauge the level of loner I was.
   
   
 
@@ -50,11 +50,11 @@ Soooo I had the most ill fated one - which looked more like an immigration form 
   
   
 
-Yeah ***this** - we got long sold the idea that knowing someone or loving someone the right way always starts with this set of questionnaires - you absolutely, no concessions given, must know your person’s favourite color, lucky day of the week , their one go to meal, their preferred time of the day to poop or in short everything crammed up ever since they took their first breath on this planet.
+Yeah ***this*** - we got long sold the idea that knowing someone or loving someone the right way always starts with this set of questionnaires - you absolutely, no concessions given, must know your person’s favourite color, lucky day of the week , their one go to meal, their preferred time of the day to poop or in short everything crammed up ever since they took their first breath on this planet.
 How else would you show your love for them if not for these little details about them ?  
 
   
-And then I remembered having a conversation with this weirdo I have known long enough than I can keep count, the one with instincts of a sloth at times, said something to me and left me stunned… (stunned partly because part of me couldn’t accept this worth of wisdom coming out of this one’s brain)  
+And then I remembered having a conversation with this weirdo I have known long enough than I can keep count, the one with instincts of a sloth at times, said something to me and left me stunned… ( ***stunned partly because part of me couldn’t accept this worth of wisdom coming out of this one’s brain*** )  
   
 …Precisely when I realised I never knew their favourite color!!  
   
@@ -74,7 +74,7 @@ And then I remembered having a conversation with this weirdo I have known long e
 
   
 I , while am not demeaning in learning about a person through their likes and dislikes , everyone has got their own way but then this struck a chord somewhere within.
- I don’t remember a day where this dysfunctional wreck has left my side for not knowing that their favourite color is pink (well , yeah ***embarassing***) and neither have I, in spite of the repeated reminders every June for making me put rasam powder in chai. 
+ I don’t remember a day where this dysfunctional wreck has left my side for not knowing that their favourite color is pink ( well , yeah ***embarassing***  ) and neither have I, in spite of the repeated reminders every June for making me put rasam powder in chai. 
 
    
 ***It’s the willingness to unlearn the silence and filling it with a new chaos each day, as long as you both get to do it together.***
